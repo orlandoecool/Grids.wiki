@@ -19,19 +19,20 @@
 
 ### Language information:
 
-For a program to work it has to be written in a certain order.
-Create a window, grid and sprite. The window and grid objects are needed for the controller, and the sprites for the draw object.
-Add winning positions, they are also needed for the controller.
-Create a Controller object to handle input.
-Create a Draw object to handle the player sprites.
-Finally run the Start command to begin the program.
-Images are recommended to be in the same folder as the grids.py file that way the only thing needed when creating a Sprite or Draw object is the image name. If they are not in that folder the image path is required for the program to work.
+For a program to work it has to be written in a certain order:
+1. Create a window, grid and sprite. The window and grid objects are needed for the controller, and the sprites for the draw object.
+2. Add winning positions, they are also needed for the controller.
+3. Create a Controller object to handle input.
+4. Create a Draw object to handle the player sprites.
+5. Finally run the Start command to begin the program.
+
+Note: Images are recommended to be in the same folder as the grids.py file that way the only thing needed when creating a Sprite or Draw object is the image name. If they are not in that folder the image path is required for the program to work.
 
 ## Language Development
 
 ### Translator Architecture:
 
-First and foremost, code is written in Grids. This code is then passed to the lexer in the grids.py file, where the code is tokenized. After tokenization is successful the parser comes into play (also located in the grids.py file). The parser makes sure the grammar rules are followed and takes the data from the commands. That data is used to run the intermediate python code. The main component of the intermediate code is the controller.py file which brings everything together (for more details about this read the intermediate code section).
+  First and foremost, code is written in Grids. This code is then passed to the lexer in the grids.py file, where the code is tokenized. After tokenization is successful the parser comes into play (also located in the grids.py file). The parser makes sure the grammar rules are followed and takes the data from the commands. That data is used to run the intermediate python code. The main component of the intermediate code is the controller.py file which brings everything together (for more details about this read the intermediate code section).
 
 ### Interfaces between the modules:
 The source project contains a file named ‘grids.py’ which includes all of Grids programming language architecture. When code is written, functions inside the Controller class are executed.
@@ -43,28 +44,29 @@ The logic behind the intermediate code centers around the Controller class. The 
 	The Action class handles user input. It consists of functions that return a boolean that defines whether a key or mouse event occurred. 
 
 ### Software development environment 
-	Grids was developed using JetBrain’s Pycharm: a Python IDE, using Python 3.6. The parsing tool used was PLY, which is an implementation of lex and yacc. 
+
+  Grids was developed using JetBrain’s Pycharm: a Python IDE, using Python 3.6. The parsing tool used was PLY, which is an implementation of lex and yacc. 
 
 ### Test methodology 
-Each module was individually tested to ensure that each of them worked as expected on their own. Then modules started to be tested together to see how they would perform when interacting between each other. Once modules interacted successfully with each other, they were implemented and tested with the lexer and parser. Finally once everything was running smoothly simple games like tic-tac-toe were created to ensure the output ran correctly and as expected.
+  Each module was individually tested to ensure that each of them worked as expected on their own. Then modules started to be tested together to see how they would perform when interacting between each other. Once modules interacted successfully with each other, they were implemented and tested with the lexer and parser. Finally once everything was running smoothly simple games like tic-tac-toe were created to ensure the output ran correctly and as expected.
 
 Example: 
 
-> Create Window(500, 500)
-> Create Grid(3,3)
-> Create Sprite(x.png, 150, 150)
-> Create Sprite(o.png, 150, 150)
-> Add WinPos((0,0), (0,1), (0,2)) 
-> Add WinPos((1,0), (1,1), (1,2))
-> Add WinPos((2,0), (2,1), (2,2)) 
-> Add WinPos((0,0), (1,0), (2,0))
-> Add WinPos((0,1), (1,1), (2,1))
-> Add WinPos((0,2), (1,2), (2,2))
-> Add WinPos((0,0), (1,1), (2,2))
-> Add WinPos((0,2), (1,1), (2,0))
-> Create Controller
-> Create Draw(x.png, o.png)
-> Start
+ Create Window(500, 500)
+ Create Grid(3,3)
+ Create Sprite(x.png, 150, 150)
+ Create Sprite(o.png, 150, 150)
+ Add WinPos((0,0), (0,1), (0,2)) 
+ Add WinPos((1,0), (1,1), (1,2))
+ Add WinPos((2,0), (2,1), (2,2)) 
+ Add WinPos((0,0), (1,0), (2,0))
+ Add WinPos((0,1), (1,1), (2,1))
+ Add WinPos((0,2), (1,2), (2,2))
+ Add WinPos((0,0), (1,1), (2,2))
+ Add WinPos((0,2), (1,1), (2,0))
+ Create Controller
+ Create Draw(x.png, o.png)
+ Start
 
 This code will create a tic-tac-toe game in a window.
 
