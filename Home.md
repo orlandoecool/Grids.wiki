@@ -52,21 +52,21 @@ The logic behind the intermediate code centers around the Controller class. The 
 
 Example: 
 
- Create Window(500, 500)
- Create Grid(3,3)
- Create Sprite(x.png, 150, 150)
- Create Sprite(o.png, 150, 150)
- Add WinPos((0,0), (0,1), (0,2)) 
- Add WinPos((1,0), (1,1), (1,2))
- Add WinPos((2,0), (2,1), (2,2)) 
- Add WinPos((0,0), (1,0), (2,0))
- Add WinPos((0,1), (1,1), (2,1))
- Add WinPos((0,2), (1,2), (2,2))
- Add WinPos((0,0), (1,1), (2,2))
- Add WinPos((0,2), (1,1), (2,0))
- Create Controller
- Create Draw(x.png, o.png)
- Start
+*  Create Window(500, 500)
+*  Create Grid(3,3)
+*  Create Sprite(x.png, 150, 150)
+*  Create Sprite(o.png, 150, 150)
+*  Add WinPos((0,0), (0,1), (0,2)) 
+*  Add WinPos((1,0), (1,1), (1,2))
+*  Add WinPos((2,0), (2,1), (2,2)) 
+*  Add WinPos((0,0), (1,0), (2,0))
+*  Add WinPos((0,1), (1,1), (2,1))
+*  Add WinPos((0,2), (1,2), (2,2))
+*  Add WinPos((0,0), (1,1), (2,2))
+*  Add WinPos((0,2), (1,1), (2,0))
+*  Create Controller
+*  Create Draw(x.png, o.png)
+*  Start
 
 This code will create a tic-tac-toe game in a window.
 
