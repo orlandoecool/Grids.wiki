@@ -48,22 +48,23 @@ The logic behind the intermediate code centers around the Controller class. The 
 ### Test methodology 
 Each module was individually tested to ensure that each of them worked as expected on their own. Then modules started to be tested together to see how they would perform when interacting between each other. Once modules interacted successfully with each other, they were implemented and tested with the lexer and parser. Finally once everything was running smoothly simple games like tic-tac-toe were created to ensure the output ran correctly and as expected.
 
-Show programs used to test your translator 
->>Create Window(500, 500)
->>Create Grid(3,3)
->>Create Sprite(x.png, 150, 150)
->>Create Sprite(o.png, 150, 150)
->>Add WinPos((0,0), (0,1), (0,2)) 
->>Add WinPos((1,0), (1,1), (1,2))
->>Add WinPos((2,0), (2,1), (2,2)) 
->>Add WinPos((0,0), (1,0), (2,0))
->>Add WinPos((0,1), (1,1), (2,1))
->>Add WinPos((0,2), (1,2), (2,2))
->>Add WinPos((0,0), (1,1), (2,2))
->>Add WinPos((0,2), (1,1), (2,0))
->>Create Controller
->>Create Draw(x.png, o.png)
->>Start
+Example: 
+
+> Create Window(500, 500)
+> Create Grid(3,3)
+> Create Sprite(x.png, 150, 150)
+> Create Sprite(o.png, 150, 150)
+> Add WinPos((0,0), (0,1), (0,2)) 
+> Add WinPos((1,0), (1,1), (1,2))
+> Add WinPos((2,0), (2,1), (2,2)) 
+> Add WinPos((0,0), (1,0), (2,0))
+> Add WinPos((0,1), (1,1), (2,1))
+> Add WinPos((0,2), (1,2), (2,2))
+> Add WinPos((0,0), (1,1), (2,2))
+> Add WinPos((0,2), (1,1), (2,0))
+> Create Controller
+> Create Draw(x.png, o.png)
+> Start
 
 This code will create a tic-tac-toe game in a window.
 
